@@ -34,6 +34,12 @@ A full invoice-to-payment automation system: OCR intake, validation, PO/GRN matc
 - Vendor banking data encrypted at rest (Fernet/AES-128) with role-based field masking at the API layer.
 - Deployed live (Render), React + TypeScript + Tailwind frontend.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/omkarsureshs/omkarsureshs/main/assets/ap-automation-dashboard.png" width="49%" />
+  <img src="https://raw.githubusercontent.com/omkarsureshs/omkarsureshs/main/assets/ap-automation-invoices.png" width="49%" />
+</p>
+<p align="center"><sub>Live screenshots — AP dashboard (real KPIs/charts) and the invoice register (match status + flagged exceptions)</sub></p>
+
 <br/>
 
 ## Other work
@@ -63,8 +69,4 @@ Deepening system-design fundamentals and concurrency/consistency patterns in dis
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/omkarsureshs/omkarsureshs/output/github-contribution-grid-snake.svg" />
     <img alt="contribution snake animation" src="https://raw.githubusercontent.com/omkarsureshs/omkarsureshs/output/github-contribution-grid-snake.svg" width="100%"/>
   </picture>
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/omkarsureshs/omkarsureshs/main/metrics.isocalendar.svg" width="100%"/>
 </p>
