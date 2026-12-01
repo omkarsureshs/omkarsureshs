@@ -1,163 +1,63 @@
-# <h1 align="center">Hey there 👋, I'm Omkar</h1>
-
-<h3 align="center">
-Backend Developer • Full Stack Engineer • Problem Solver
-</h3>
-
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Building+Production-Ready+Applications;Learning+System+Design+%26+Backend+Engineering;DSA+Enthusiast+%7C+Tech+Explorer;Always+Building+Something+New+🚀" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:36BCF7&height=200&section=header&text=Omkar%20S%20S&fontSize=46&fontColor=ffffff&fontAlign=50&fontAlignY=38&desc=Backend-focused%20Full%20Stack%20Engineer&descAlign=50&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
 </p>
 
----
-
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=omkarsureshs&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="views" />
-
   <a href="mailto:omkarsuresh14@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-omkarsuresh14%40gmail.com-red?style=flat-square&logo=gmail&logoColor=white" />
   </a>
-
   <a href="https://www.linkedin.com/in/omkar-s-s-b85655295/">
-    <img src="https://img.shields.io/badge/LinkedIn-Omkar%20S%20S-blue?style=for-the-badge&logo=linkedin" />
+    <img src="https://img.shields.io/badge/LinkedIn-Omkar%20S%20S-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
   </a>
-
-  <img src="https://img.shields.io/badge/Open%20To-Internships-success?style=for-the-badge" />
+  <a href="https://github.com/omkarsureshs/ap-automation">
+    <img src="https://img.shields.io/badge/Featured-AP%20Automation-black?style=flat-square&logo=github" />
+  </a>
 </p>
 
----
+Computer Science undergrad (6th semester), building production-shaped backend systems — not tutorial clones. I design for the failure cases first: race conditions, hostile input, OCR noise, third-party API outages — then make it work.
 
-# 🚀 About Me
+<br/>
 
-```yaml
-Name: Omkar S S
-Role: Backend & Full Stack Developer
-Education: 6th Semester Computer Science Engineering
-Current Focus:
-  - Backend Engineering
-  - Full Stack Development
-  - System Design
-  - Production Deployments
-  - DSA & Problem Solving
+## Featured project — AP Automation
 
-Strengths:
-  - Public Speaking
-  - Technical Presentations
-  - Fast Learning
-  - Building Real-World Projects
+A full invoice-to-payment automation system: OCR intake, validation, PO/GRN matching, a configurable multi-role approval engine, and payment tracking.
 
-Mission:
-  Becoming an industry-ready software engineer
-  capable of building scalable systems.
-```
+**[Live demo →](https://ap-automation-frontend-dhgz.onrender.com/)** &nbsp;·&nbsp; **[Source →](https://github.com/omkarsureshs/ap-automation)**
 
----
+- Django + DRF backend across 7 domain-separated apps, 175 automated tests, 4-role RBAC via a custom permission layer.
+- OCR (Tesseract) + regex extraction for compliance-critical fields, validated against a modulo-36 GSTIN checksum algorithm; an LLM (Gemini) handles unstructured line-item parsing as a best-effort enrichment that never blocks the core pipeline.
+- 2-way/3-way PO–GRN–invoice matching with 1% tolerance logic, and a configurable amount-banded parallel approval workflow with automatic SLA escalation.
+- Prevented double-payment and double-approval race conditions under concurrent requests using PostgreSQL row-level locking (`SELECT ... FOR UPDATE`) inside atomic transactions.
+- Vendor banking data encrypted at rest (Fernet/AES-128) with role-based field masking at the API layer.
+- Deployed live (Render), React + TypeScript + Tailwind frontend.
 
-# 🌱 Currently Exploring
+<br/>
+
+## Other work
+
+| Project | What it is |
+|---|---|
+| **[campus-platform](https://github.com/omkarsureshs/campus-platform)** | Full-stack campus notes & events platform |
+| **[neetcode-submissions](https://github.com/omkarsureshs/neetcode-submissions)** | DSA problem solutions (Python) |
+
+<br/>
+
+## Stack
+
+`Python` · `Django` / `DRF` · `PostgreSQL` · `React` · `TypeScript` · `Tailwind` · `JWT` · `Docker` · `Git`
+
+<br/>
+
+## Currently working on
+
+Deepening system-design fundamentals and concurrency/consistency patterns in distributed and database-backed systems, ahead of SWE internship interviews.
+
+<br/>
 
 <p align="center">
-
-<img src="https://img.shields.io/badge/Backend%20Architecture-0A66C2?style=for-the-badge" />
-<img src="https://img.shields.io/badge/System%20Design-FF6B6B?style=for-the-badge" />
-<img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Authentication%20Systems-121011?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Deployment%20Workflows-6DB33F?style=for-the-badge" />
-
-</p>
-
----
-
-# 🛠️ Tech Stack
-
-## 👨‍💻 Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,javascript,html,css,sql" />
-</p>
-
----
-
-## ⚛️ Frontend
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind" />
-</p>
-
----
-
-## ⚙️ Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,django,fastapi" />
-</p>
-
----
-
-## 🗄️ Database & Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=postgresql,docker,git,github,vscode" />
-</p>
-
----
-
-# 🧠 What I'm Working On
-
-```bash
-Building scalable full-stack applications using:
-
-⚛️ React
-⚙️ Express.js
-🐘 PostgreSQL
-🔐 JWT Authentication
-☁️ Deployment Workflows
-```
----
-
-# 🔥 GitHub Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=omkarsureshs&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-# 🎯 2026 Goals
-
-- 🚀 Secure a strong Software Engineering Internship
-- 🧠 Master DSA for placements
-- ☁️ Learn Cloud & Deployment deeply
-- 🏗️ Build scalable production-grade systems
-- 🔥 Contribute to Open Source
-- 📈 Become highly proficient in Backend Engineering
-
----
-
-# 🧠 Developer Philosophy
-
-> “Good software is not just code that works.  
-> It’s code that scales, survives, and stays maintainable.”
-
----
-
-# 🤝 Let's Connect
-
-<p align="center">
-
-<a href="mailto:omkarsuresh14@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-omkarsuresh14%40gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/omkar-s-s-b85655295/">
-  <img src="https://img.shields.io/badge/LinkedIn-Omkar%20S%20S-blue?style=for-the-badge&logo=linkedin"/>
-</a>
-
-</p>
-
----
-
-<p align="center">
-  
-### ⚡ Always Learning • Always Building • Always Improving ⚡
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/omkarsureshs/omkarsureshs/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/omkarsureshs/omkarsureshs/output/github-contribution-grid-snake.svg" />
+    <img alt="contribution snake animation" src="https://raw.githubusercontent.com/omkarsureshs/omkarsureshs/output/github-contribution-grid-snake.svg" width="100%"/>
+  </picture>
 </p>
