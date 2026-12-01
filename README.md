@@ -12,6 +12,9 @@
   <a href="https://github.com/omkarsureshs/ap-automation">
     <img src="https://img.shields.io/badge/Featured-AP%20Automation-black?style=flat-square&logo=github" />
   </a>
+  <a href="https://github.com/omkarsureshs/ap-automation/actions/workflows/ci.yml">
+    <img src="https://github.com/omkarsureshs/ap-automation/actions/workflows/ci.yml/badge.svg" />
+  </a>
 </p>
 
 Computer Science undergrad (6th semester), building production-shaped backend systems — not tutorial clones. I design for the failure cases first: race conditions, hostile input, OCR noise, third-party API outages — then make it work.
@@ -60,4 +63,8 @@ Deepening system-design fundamentals and concurrency/consistency patterns in dis
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/omkarsureshs/omkarsureshs/output/github-contribution-grid-snake.svg" />
     <img alt="contribution snake animation" src="https://raw.githubusercontent.com/omkarsureshs/omkarsureshs/output/github-contribution-grid-snake.svg" width="100%"/>
   </picture>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/omkarsureshs/omkarsureshs/main/metrics.isocalendar.svg" width="100%"/>
 </p>
